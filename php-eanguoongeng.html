@@ -12,10 +12,10 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/zh-php5-juillet-2011/php-anguoanhu.html">
+        <link rel="canonical" href="https://stahe.github.io/zh-php5-juillet-2011/php-eanguoongeng.html">
       
       
-        <link rel="prev" href="hiong-mysql-ininghuieiiuaniani.html">
+        <link rel="prev" href="iani-impots-eie-mysql.html">
       
       
         <link rel="next" href="php-uui.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>9. PHP 网络函数 - 通过示例学习PHP5</title>
+        <title>9. PHP 的网络功能 - 通过示例学习PHP5</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              9. PHP 网络函数
+              9. PHP 的网络功能
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aianaiauaning.html" class="md-nav__link">
+      <a href="onguouaningeaian.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. 搭建开发环境
+    2. 工作环境的搭建
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="php-ihu.html" class="md-nav__link">
+      <a href="phpeihuhihi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. PHP 基础
+    3. PHP的基础知识
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ingongiani---huieiiuan.html" class="md-nav__link">
+      <a href="ingongiani---impots.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. 应用练习 – 税费计算
+    4. 应用练习 - IMPOTS
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ingongiani----hionguiiangininghuieiiuan-impots03.html" class="md-nav__link">
+      <a href="ingongiani---aiuiiange-impotsimpots03.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. 应用练习——使用对象进行税费计算 (impots_03)
+    6. 应用练习 - 带对象的 IMPOTS（impots_03）
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hiong-mysql-huuuuaniiong.html" class="md-nav__link">
+      <a href="hiong-sgbd-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 使用 MySQL 数据库管理系统
+    7. 使用 SGBD MySql
   
 
     
@@ -492,14 +494,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hiong-mysql-ininghuieiiuaniani.html" class="md-nav__link">
+      <a href="iani-impots-eie-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. 使用 MySQL 进行税费计算练习
+    8. 练习 IMPOTS 配合 MySQL
   
 
     
@@ -535,7 +537,7 @@
   <span class="md-ellipsis">
     
   
-    9. PHP 网络函数
+    9. PHP 的网络功能
   
 
     
@@ -546,14 +548,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="php-anguoanhu.html" class="md-nav__link md-nav__link--active">
+      <a href="php-eanguoongeng.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. PHP 网络函数
+    9. PHP 的网络功能
   
 
     
@@ -579,10 +581,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#91-ip-inet_01" class="md-nav__link">
+  <a href="#91-ipinet_01" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.1. 检索互联网上某台机器的名称或 IP 地址 (inet_01)
+        9.1. 获取互联网上某台机器的名称或地址（IP）（inet_01）
       
     </span>
   </a>
@@ -593,7 +595,7 @@
   <a href="#92-web-inet_02" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.2. 一个 Web 客户端（ inet_02）
+        9.2. 一个 Web 客户端 ( inet_02)
       
     </span>
   </a>
@@ -615,7 +617,7 @@
   <a href="#94-inet_04" class="md-nav__link">
     <span class="md-ellipsis">
       
-        9.4. 第二个用于发送电子邮件的程序（inet_04）
+        9.4. 第二个邮件发送程序（inet_04）
       
     </span>
   </a>
@@ -664,14 +666,14 @@
   
   
     <li class="md-nav__item">
-      <a href="huieiiuaniu-web-uueanengiaoueiani.html" class="md-nav__link">
+      <a href="iani-impotshiong-web-uueanengiaou.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. 税费计算：基于 Web 服务和三层架构的练习
+    11. 练习 IMPOTS，使用 WEB 服务和三层架构
   
 
     
@@ -691,14 +693,14 @@
   
   
     <li class="md-nav__item">
-      <a href="hui-xml-enang-simplexml01.html" class="md-nav__link">
+      <a href="enanghui-xml-simplexml01.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. 处理 XML 文档 (simplexml_01)
+    12. 文档处理 XML (simplexml_01)
   
 
     
@@ -718,14 +720,14 @@
   
   
     <li class="md-nav__item">
-      <a href="huieiiuanxml-iani.html" class="md-nav__link">
+      <a href="ianii-impots-eie-xml.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. 税费计算：XML 练习
+    13. 练习题 IMPOTS 配合 XML
   
 
     
@@ -755,33 +757,33 @@
 
 
 
-<p><a id="refheading399301881943603"></a></p>
-<h1 id="9-php">9. <span style="color: #365f91">PHP 网络函数</span></h1>
-<p>接下来我们将讨论 PHP 的网络函数，这些函数允许我们进行 TCP/IP（传输控制协议/互联网协议）编程。</p>
-<p><a id="refheading399321881943603"></a></p>
-<h2 id="91-ip-inet_01">9.1. <span style="color: #4f81bd">检索互联网上某台机器的名称或 IP 地址 (inet_01)</span></h2>
+<p><span id="refheading399301881943603" name="refheading399301881943603" class="odt-bookmark-anchor"></span></p>
+<h1 id="9-php">9. <span style="color: #365f91">PHP 的网络功能</span></h1>
+<p>现在我们来探讨 PHP 的网络功能，这些功能使我们能够进行 TCP / IP（传输控制协议 / 互联网协议）的编程。</p>
+<p><span id="refheading399321881943603" name="refheading399321881943603" class="odt-bookmark-anchor"></span></p>
+<h2 id="91-ipinet_01">9.1. <span style="color: #4f81bd"><strong>获取互联网上某台机器的名称或地址（IP）（inet_01）</strong></span></h2>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-php">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?php</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// functions machine name &lt;--&gt; address IP machine</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 执行“机器名称 &lt;--&gt; 地址”功能 IP 机器</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">ini_set(</span><span style="color:#008000">&quot;display_errors&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;off&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// constants</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 常量</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">$HOTES</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">array</span><span style="color:#000000">(</span><span style="color:#008000">&quot;istia.univ-angers.fr&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;www.univ-angers.fr&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;www.ibm.com&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;localhost&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;xx&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// IP addresses of $HOTES machines</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// $HOTES 机器的 IP 地址</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">for</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$i</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000080">0</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="color:#0000ff">$i</span><span style="color:#008080"> </span><span style="color:#000000">&lt;</span><span style="color:#008080"> </span><span style="color:#000000">count(</span><span style="color:#0000ff">$HOTES</span><span style="color:#000000">);</span><span style="color:#008080"> </span><span style="color:#0000ff">$i</span><span style="color:#000000">++)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">getIPandName(</span><span style="color:#0000ff">$HOTES</span><span style="color:#000000">[</span><span style="color:#0000ff">$i</span><span style="color:#000000">]);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// end</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 结束</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">exit</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">//------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">getIPandName(</span><span style="color:#0000ff">$nomMachine</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">//$nomMachine: name of the machine whose address is required IP: name of the machine whose address is required IP: name of the machine whose address is required</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// nomMachine--&gt;adresse IP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">//$nomMachine：要获取其地址的机器名称 IP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// nomMachine--&gt;地址 IP</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$ip</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">gethostbyname(</span><span style="color:#0000ff">$nomMachine</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$ip</span><span style="color:#008080"> </span><span style="color:#000000">!=</span><span style="color:#008080"> </span><span style="color:#0000ff">$nomMachine</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;ip[</span><span style="color:#0000ff">$nomMachine</span><span style="color:#008000">]=</span><span style="color:#0000ff">$ip</span><span style="color:#008000">\n&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// address IP --&gt; nomMachine</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 地址 IP --&gt; nomMachine</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#0000ff">$name</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">gethostbyaddr(</span><span style="color:#0000ff">$ip</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$name</span><span style="color:#008080"> </span><span style="color:#000000">!=</span><span style="color:#008080"> </span><span style="color:#0000ff">$ip</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;name[</span><span style="color:#0000ff">$ip</span><span style="color:#008000">]=</span><span style="color:#0000ff">$name</span><span style="color:#008000">\n&quot;</span><span style="color:#000000">;</span></span></span>
@@ -809,70 +811,71 @@
 </code></pre></div>
 <p><strong>注释</strong></p>
 <ul>
-  <li>第 4 行：我们指示系统不要显示运行时错误。
+  <li>第 4 行：要求不显示运行错误。
   </li>
 </ul>
 
-<p>第 15 行的 <em>getIpandName</em> 函数中使用了 PHP 的网络函数。</p>
+<p>第 15 行中的 <em>getIpandName</em> 函数使用了 PHP 的网络函数。</p>
 <ul>
-  <li>第 18 行：<i>gethostbyname($name)</i> 函数用于获取名为 <i>$name</i> 的机器的 IP 地址“ip3.ip2.ip1.ip0”。如果名为 <i>$name</i> 的机器不存在，该函数将返回 <i>$name</i> 作为结果。
+  <li>第 18 行：<i>gethostbyname($nom)</i> 函数用于获取名为 $nom 的机器的 IP &quot;ip3.ip2.ip1.ip0&quot; 地址。 如果机器 $nom 不存在，该函数将返回 $nom 作为结果。
   </li>
-  <li>第 22 行：<i>gethostbyaddr($ip)</i> 函数用于获取 IP 地址为 $ip 的机器的主机名，格式为“ip3.ip2.ip1.ip0”。如果 <i>$ip</i> 对应的机器不存在，该函数将返回 <i>$ip</i> 作为结果。
+  <li>第 22 行：函数 <i>gethostbyaddr($ip)</i> 用于获取地址为 $ip 的机器名称，其格式为 &quot;ip3.ip2.ip1.ip0&quot;。 如果机器 $ip 不存在，该函数将返回 $ip 作为结果。
   </li>
 </ul>
-<p><a id="refheading399341881943603"></a>
-<a id="inet02"></a></p>
-<h2 id="92-web-inet_02">9.2. <span style="color: #4f81bd"><strong>一个 Web 客户端（</strong> <strong>inet_02）</strong></span></h2>
+
+<p><span id="refheading399341881943603" name="refheading399341881943603" class="odt-bookmark-anchor"></span>
+<span id="inet02" name="inet02" class="odt-bookmark-anchor"></span></p>
+<h2 id="92-web-inet_02">9.2. <span style="color: #4f81bd"><strong>一个 Web 客户端 (</strong> <strong>inet_02)</strong></span></h2>
 <p>一个用于获取网站首页内容的脚本。</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-php">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?php</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// error management</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 错误处理</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">ini_set(</span><span style="color:#008000">&quot;display_errors&quot;</span><span style="color:#000000">,</span><span style="color:#008000">&quot;off&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// otain the text HTML from URL</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// list of websites</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 获取 URL 的文本 HTML</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 网站列表</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">$SITES</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">array</span><span style="color:#000000">(</span><span style="color:#008000">&quot;istia.univ-angers.fr&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;www.univ-angers.fr&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;www.ibm.com&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;xx&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// reading the index pages of the sites in the $SITES table</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 读取表格中网站的索引页面 $SITES</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">for</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$i</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000080">0</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="color:#0000ff">$i</span><span style="color:#008080"> </span><span style="color:#000000">&lt;</span><span style="color:#008080"> </span><span style="color:#000000">count(</span><span style="color:#0000ff">$SITES</span><span style="color:#000000">);</span><span style="color:#008080"> </span><span style="color:#0000ff">$i</span><span style="color:#000000">++)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// read site index page $SITES[$i]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 读取网站 $SITES 的索引页 [$i]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$résultat</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">getIndex(</span><span style="color:#0000ff">$SITES</span><span style="color:#000000">[</span><span style="color:#0000ff">$i</span><span style="color:#000000">]);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// result display</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 显示结果</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;</span><span style="color:#0000ff">$résultat</span><span style="color:#008000">\n&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">}</span><span style="font-style:italic;color:#808080">//for</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// end</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}//用于</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 结束</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">exit</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">//-----------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">getIndex(</span><span style="color:#0000ff">$site</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// reads the URL $site/ and stores it in the $site.html file</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// create file $site.html</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 读取 URL $site/ 并将其存储在文件 $site.html 中</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 创建文件 $site.html</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$html</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fopen(</span><span style="color:#008000">&quot;</span><span style="color:#0000ff">$site</span><span style="color:#008000">.html&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;w&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(!</span><span style="color:#0000ff">$html</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Erreur lors de la création du fichier </span><span style="color:#0000ff">$site</span><span style="color:#008000">.html&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// open a connection on port 80 of $site</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 在 $site 的 80 端口上建立连接</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$connexion</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fsockopen(</span><span style="color:#0000ff">$site</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">80</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// return if error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 若发生错误则返回</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(!</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Echec de la connexion au site (</span><span style="color:#0000ff">$site</span><span style="color:#008000">,80) : </span><span style="color:#0000ff">$erreur</span><span style="color:#008000">&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// $connexion represents a bidirectional communication flow</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// between the client (this program) and the contacted web server</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// this channel is used for the exchange of orders and information</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the dialog protocol is HTTP</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the customer sends the get command to request URL /</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// syntaxe get URL HTTP/1.0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// protocol HTTP headers must end with an empty line</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// $connexion 代表客户端（本程序）与所联系的Web服务器之间的双向通信流</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 在客户端（本程序）与所连接的Web服务器之间</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 该通道用于交换命令和信息</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 对话协议为 HTTP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 客户端发送 get 命令以请求 URL /</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// GET语法 URL HTTP/1.0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// HTTP 协议的头部（headers）必须以空行结尾</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">fputs(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;GET / HTTP/1.0\n\n&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the server will now respond on channel $connexion. It will send all</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// then close the channel. The client therefore reads everything that arrives from $connexion</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// until the channel closes</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 服务器现在将在 $connexion 通道上进行响应。它将发送所有</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 这些数据，然后关闭通道。因此客户端会读取来自 $connexion</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 直到通道关闭</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">while</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$ligne</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fgets(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1000</span><span style="color:#000000">))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fputs(</span><span style="color:#0000ff">$html</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$ligne</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the customer in turn closes the connection</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 客户端随后关闭连接</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// close file $html</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 关闭文件 $html</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$html</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// return</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 返回</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Transfert réussi de la page index du site </span><span style="color:#0000ff">$site</span><span style="color:#008000">&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
@@ -917,197 +920,198 @@
 <a id="__codelineno-1-19" name="__codelineno-1-19"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>第 1–11 行是服务器响应的 HTTP 头
+  <li>第1-11行是服务器响应的HTTP头部信息
   </li>
-  <li>第 1 行：服务器指示客户端重定向至第 8 行指定的 URL
+  <li>第 1 行：服务器要求客户端重定向至第 8 行指定的 URL
   </li>
   <li>第2行：响应的日期和时间
   </li>
-  <li>第 3 行：Web 服务器标识
+  <li>第3行：Web服务器的标识
   </li>
-  <li>第 4 行：服务器发送的内容。此处为从第 13 行开始的 HTML 页面
+  <li>第4行：服务器发送的内容。此处为第13行开始的HTML页面
   </li>
-  <li>第 12 行：结束 HTTP 头信息的空行
+  <li>第 12 行：结束 HTTP 头部的空行
   </li>
-  <li>第13–19行：Web服务器发送的HTML页面。
+  <li>第13-19行：Web服务器发送的HTML页面。
   </li>
 </ul>
 
 <p><strong>代码注释：</strong></p>
 <ul>
-  <li>第 7 行：我们想要获取其首页的网站 URL 列表。这些 URL 将存储在文本文件 [sitename.html] 中。
+  <li>第 7 行：要获取其首页的网站 URL 列表。该列表将存储在文本文件 [nomsite.html] 中。
   </li>
-  <li>第 11 行：<i>getIndex</i> 函数负责执行此操作
+  <li>第 11 行：函数 <i>getIndex</i> 负责执行此操作
   </li>
-  <li>第 19 行：<i>getIndex($site)</i> 函数下载 <i>$site</i> 网站的根页面（或首页），并将其存储在文本文件 <i>$site.html </i>中。
+  <li>第19行：函数 <i>getIndex($site)</i> 下载网站 $site 的根页面（或首页），并将其存储在文本文件 $site<i>.html </i>中。
   </li>
-  <li>第 27 行：<i>fsockopen($site,$port)</i> 函数与运行在 <i>$site</i> 机器 <i>$port</i> 端口上的 TCP/IP 服务建立连接。一旦客户端/服务器连接建立，许多 TCP/IP 服务都会交换文本行。此处的情况正是如此，使用的是 HTTP（超文本传输协议）。 来自服务器的数据流可被视为文本文件，来自客户端的数据流亦是如此。
+  <li>第27行：<i>fsockopen($site,$port)</i> 函数用于与 TCP 服务建立连接 / IP 服务，该服务运行在 $site 机器的 $port 端口上。 一旦客户端/服务器连接建立，许多 TCP / IP 服务便会交换文本行。此处的情况正是 HTTP 协议（HyperText 传输协议）的示例。 此时，从服务器发往客户端的数据流可被视为文本文件进行处理。从客户端发往服务器的数据流亦是如此。
   </li>
-  <li>第 38 行：<i>fpsut</i> 函数允许客户端向服务器发送数据。此处发送的文本行含义如下：“我想要（GET）我所连接的网站的根页面（/）。我使用的是 HTTP 1.0 版本。”该协议的当前版本为 1.1。
+  <li>第38行：<i>fputs</i>函数允许客户端向服务器发送数据。此处发送的文本行含义如下：“我想要（GET）当前连接网站的根页面（/）。 我使用的是 HTTP 协议 1.0 版”。该协议的当前版本为 1.1。
   </li>
-  <li>第 42 行：可通过 <i>while</i> 循环逐行读取服务器响应的文本行，并将其保存到文本文件 [$site.html] 中。一旦 Web 服务器发送了请求的页面，它就会关闭与客户端的连接。在客户端，这将被检测为文件结束。
+  <li>第 42 行：服务器响应中的文本行可以通过 <i>while</i> 循环逐行读取，并保存到文本文件 [$site.html] 中。当 Web 服务器发送了所请求的页面后，它会关闭与客户端的连接。 在客户端，这将被检测为文件结束。
   </li>
 </ul>
-<p><a id="refheading399361881943603"></a></p>
+
+<p><span id="refheading399361881943603" name="refheading399361881943603" class="odt-bookmark-anchor"></span></p>
 <h2 id="93-smtp-inet_03">9.3. <span style="color: #4f81bd">SMTP 客户端 (inet_03)</span></h2>
-<p>在 TCP/IP 协议中，SMTP（简单邮件传输协议）是邮件投递服务的通信协议。</p>
-<p>注意事项：</p>
+<p>在 TCP / IP 等协议中，SMTP（SendMail 传输协议）是消息发送服务的通信协议。</p>
+<p>注：</p>
 <ul>
-  <li>在安装了杀毒软件的 Windows 机器上，杀毒软件可能会阻止 PHP 脚本连接到 SMTP 服务器的 25 号端口。因此，您必须禁用杀毒软件。以 McAfee 为例，您可以这样操作：
+  <li>在安装了杀毒软件的Windows机器上，杀毒软件可能会阻止脚本PHP连接到SMTP服务器的25号端口。此时需要禁用杀毒软件。以McAfee为例，操作步骤如下：
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000643000001ECE58BB136.png" width="680" height="209" style="display:inline-block; margin:4px;width:17.997cm;height:5.525cm;" class="odt-zoomable" data-zoom-src="images/1000000000000643000001ECE58BB136.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000643000001ECE58BB136.png" width="680" height="209" style="display:inline-block; margin:4px;width:17.997cm;height:5.523cm;" class="odt-zoomable" data-zoom-src="images/1000000000000643000001ECE58BB136.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，打开 VirusScan 控制台
+  <li>在 [1] 中，启用 VirusScan 控制台
   </li>
-  <li>在 [2] 中，停止 [On-Access Protection] 服务
+  <li>在 [2] 中，停止 [Protection lors de l&#x27;accès] 服务
   </li>
-  <li>在 [3] 中，该服务已停止
+  <li>在 [3] 时，服务已停止
   </li>
 </ul>
 
 <p>脚本：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-php">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?php</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// client SMTP (SendMail Transfer Protocol) for sending a message</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// information is taken from a $INFOS file containing the following lines</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// line 1: smtp, sender, recipient</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// next lines: message text</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// sender: email sender</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// recipient: email recipient</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// smtp: name of smtp server to use</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// communication protocol SMTP client-server</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; client connects to smtp server port 25</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- server sends him a welcome message</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; customer sends command EHLO: machine name</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- server responds OK or not</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; customer sends mail order from: &lt;sender&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- server responds OK or not</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; client sends the rcpt to command: &lt;recipient&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- server responds OK or not</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; customer sends data order</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- server responds OK or not</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; client sends all the lines of its message and ends with a line containing the</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// single character .</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- server responds OK or not</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; customer sends quit order</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- server responds OK or not</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// server responses have the form xxx text where xxx is a 3-digit number. Any number xxx &gt;=500</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// indicates an error. The answer may consist of several lines all beginning with xxx except the last one</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// of the form xxx(space)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// exchanged text lines must end with the characters RC(#13) and LF(#10)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// data</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">$INFOS</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#008000">&quot;mail.txt&quot;</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="font-style:italic;color:#808080">// mail settings</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// retrieve mail parameters</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 客户端 SMTP（SendMail 传输协议）用于发送消息</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 信息取自一个名为 $INFOS 的文件，该文件包含以下行</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 第 1 行：smtp、发件人、收件人</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 后续行：消息正文</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 发件人：发件人邮箱</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 收件人：收件人邮箱</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// smtp：要使用的 smtp 服务器名称</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 通信协议 SMTP 客户端-服务器</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; 客户端连接到 SMTP 服务器的 25 号端口</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- 服务器向其发送欢迎信息</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; 客户端发送命令 EHLO：其主机名</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- 服务器返回 OK 或不响应</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; 客户端发送邮件指令：mail from: &lt;发件人&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- 服务器响应 OK 或不响应</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; 客户端发送 rcpt 命令至：&lt;收件人&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- 服务器响应 OK 或不响应</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; 客户端发送 data 命令</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- 服务器响应 OK 或不响应</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; 客户端发送消息中的所有行，并以包含</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 的单个字符。</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- 服务器响应 OK 或不响应</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -&gt; 客户端发送 quit 命令</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// &lt;- 服务器响应 OK 或不响应</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 服务器的响应格式为 xxx 文本，其中 xxx 是三位数。所有 xxx 数值 &gt;=500</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 表示发生错误。响应可能包含多行，除最后一行外均以 xxx 开头</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 格式为 xxx(空格)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 交换的文本行必须以字符 RC(#13) 和 LF(#10) 结尾</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 数据</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">$INFOS = &quot;mail.txt&quot;; // 邮件发送参数</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 获取邮件参数</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">list</span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">getInfos(</span><span style="color:#0000ff">$INFOS</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// mistake?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 错误？</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;</span><span style="color:#0000ff">$erreur</span><span style="color:#008000">\n&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">exit</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Envoi du message [</span><span style="color:#0000ff">$smtpServer</span><span style="color:#008000">,</span><span style="color:#0000ff">$expéditeur</span><span style="color:#008000">,</span><span style="color:#0000ff">$destinataire</span><span style="color:#008000">]\n&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// sending mail in verbose mode</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 以详细模式发送邮件</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">$résultat</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendmail(</span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Résultat de l&#x27;envoi : </span><span style="color:#0000ff">$résultat</span><span style="color:#008000">\n&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// end</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 结束</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">exit</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">//-----------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">getInfos(</span><span style="color:#0000ff">$fichier</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// returns information ($smtp,$expéditeur,$destinataire,$message) taken from text file $fichier</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// line 1: smtp, sender, recipient</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// next lines: message text</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// opening of $fichier</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 返回信息（$smtp,$expéditeur,$destinataire,$message) 来自文本文件 $fichier</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 第 1 行：smtp、发件人、收件人</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 后续行：邮件正文</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 打开 $fichier</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$infos</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fopen(</span><span style="color:#0000ff">$fichier</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;r&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// does the $fichier file exist?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 文件 $fichier 是否存在</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(!</span><span style="color:#0000ff">$infos</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">array</span><span style="color:#000000">(</span><span style="color:#008000">&quot;Le fichier </span><span style="color:#0000ff">$fichier</span><span style="color:#008000"> n&#x27;a pu être ouvert en lecture&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// read the 1st line</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 读取第一行</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$ligne</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fgets(</span><span style="color:#0000ff">$infos</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1000</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// delete end-of-line mark</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 删除换行符</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$ligne</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">cutNewLineChar(</span><span style="color:#0000ff">$ligne</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// retrieving smtp, sender and recipient fields</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 提取 smtp、发件人、收件人字段</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$champs</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">explode(</span><span style="color:#008000">&quot;,&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$ligne</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// do we have the right number of fields?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 字段数量是否正确？</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(count(</span><span style="color:#0000ff">$champs</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">!=</span><span style="color:#008080"> </span><span style="color:#000080">3</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#008000">&quot;La ligne 1 du fichier </span><span style="color:#0000ff">$fichier</span><span style="color:#008000"> (serveur smtp, expéditeur, destinataire) a un</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">nombre de champs incorrect&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// &quot;processing&quot; the recovered information</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 对提取的信息进行“处理”</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">for</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$i</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000080">0</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="color:#0000ff">$i</span><span style="color:#008080"> </span><span style="color:#000000">&lt;</span><span style="color:#008080"> </span><span style="color:#000000">count(</span><span style="color:#0000ff">$champs</span><span style="color:#000000">);</span><span style="color:#008080"> </span><span style="color:#0000ff">$i</span><span style="color:#000000">++)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#0000ff">$champs</span><span style="color:#000000">[</span><span style="color:#0000ff">$i</span><span style="color:#000000">]</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">trim(</span><span style="color:#0000ff">$champs</span><span style="color:#000000">[</span><span style="color:#0000ff">$i</span><span style="color:#000000">]);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// field recovery</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 提取字段</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">list</span><span style="color:#000000">(</span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#0000ff">$champs</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// read message</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 读取邮件</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$message</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">while</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$ligne</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fgets(</span><span style="color:#0000ff">$infos</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1000</span><span style="color:#000000">))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#0000ff">$message</span><span style="color:#000000">.=</span><span style="color:#0000ff">$ligne</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$infos</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// return</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 返回</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">array</span><span style="color:#000000">(</span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">//-----------------------------------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">sendmail(</span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// sends $message to smtp server $smtpserver from $expéditeur</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// for $destinataire. If $verbose=1, tracks client-server exchanges</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// retrieve the customer&#x27;s name</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 将 $message 发送至 SMTP 服务器 $smtpserver，发件人为 $expéditeur</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 发给 $destinataire。若 $verbose=1，则跟踪客户端与服务器的通信</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 获取客户端名称</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$client</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">gethostbyaddr(gethostbyname(</span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// open a connection on port 25 of $smtpServer</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 在 $smtpServer 的 25 端口上建立连接</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$connexion</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fsockopen(</span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">25</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// return if error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 若发生错误则返回</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(!</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Echec de la connexion au site (</span><span style="color:#0000ff">$smtpServer</span><span style="color:#008000">,25)&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// $connexion represents a bidirectional communication flow</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// between the client (this program) and the smtp server contacted</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// this channel is used for the exchange of orders and information</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// after connection, the server sends a welcome message which is read as follows</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// $connexion 代表双向通信流</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 在客户端（本程序）与所连接的 SMTP 服务器之间</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 该通道用于交换命令和信息</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 连接建立后，服务器发送一条欢迎消息，我们读取该消息</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$erreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$erreur</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// cmde ehlo:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// ehlo命令：</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$erreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;EHLO </span><span style="color:#0000ff">$client</span><span style="color:#008000">&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$erreur</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// cmde mail from:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// mail from 命令：</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$erreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;MAIL FROM: &lt;</span><span style="color:#0000ff">$expéditeur</span><span style="color:#008000">&gt;&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$erreur</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// cmde rcpt to:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 命令 rcpt to:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$erreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;RCPT TO: &lt;</span><span style="color:#0000ff">$destinataire</span><span style="color:#008000">&gt;&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$erreur</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// cmde data</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 数据命令</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$erreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;DATA&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$erreur</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// prepare message to send</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// it must contain the lines</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// From: expéditeur</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// To: recipient</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// blank line</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// Message</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 准备发送消息</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 它必须包含以下行</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 发件人：发件人</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 收件人：</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 空行</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 消息</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// .</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$data</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#008000">&quot;From: </span><span style="color:#0000ff">$expéditeur</span><span style="color:#008000">\r\nTo: </span><span style="color:#0000ff">$destinataire</span><span style="color:#008000">\r\n</span><span style="color:#0000ff">$message</span><span style="color:#008000">\r\n.\r\n&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$erreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$data</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0</span><span style="color:#000000">);</span></span></span>
@@ -1115,76 +1119,76 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$erreur</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// cmde quit</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 退出命令</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$erreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;QUIT&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$erreur</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// end</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 结束</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">fclose(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Message envoyé&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// --------------------------------------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">sendCommand(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$commande</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$verbose</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$withRCLF</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// sends $commande to the $connexion channel</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// verbose mode if $verbose=1</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// if $withRCLF=1, adds sequence RCLF to exchange</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// data</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 将 $commande 发送到频道 $connexion</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 如果 $verbose=1，则启用详细模式</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 如果 $withRCLF=1，则将序列 RCLF 添加到交换中</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 数据</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$withRCLF</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#0000ff">$RCLF</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#008000">&quot;\r\n&quot;</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">else</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#0000ff">$RCLF</span><span style="color:#000000">=</span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// send cmde if $commande not empty</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 若 $commande 不为空，则发送命令</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$commande</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">fputs(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;</span><span style="color:#0000ff">$commande$RCLF</span><span style="color:#008000">&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// possible echo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 可能的回显</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$verbose</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="color:#000000">affiche(</span><span style="color:#0000ff">$commande</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span><span style="font-style:italic;color:#808080">////if</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// reading response</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }//if</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 读取响应</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$réponse</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fgets(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1000</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// possible echo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 可能的回显</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$verbose</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#000000">affiche(</span><span style="color:#0000ff">$réponse</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">2</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// error code recovery</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 获取错误代码</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$codeErreur</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">substr(</span><span style="color:#0000ff">$réponse</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">3</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// last line of the answer?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 是否为响应的最后一行？</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">while</span><span style="color:#008080"> </span><span style="color:#000000">(substr(</span><span style="color:#0000ff">$réponse</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">3</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">==</span><span style="color:#008080"> </span><span style="color:#008000">&quot;-&quot;</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     // reading response</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">     // 读取响应</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="color:#0000ff">$réponse</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">fgets(</span><span style="color:#0000ff">$connexion</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">1000</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">     // possible echo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">     // 可能的回显</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$verbose</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="color:#000000">affiche(</span><span style="color:#0000ff">$réponse</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">2</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span><span style="font-style:italic;color:#808080">////while</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// answer completed</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// error returned by the server?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }//while</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 响应结束</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 服务器返回的错误？</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$codeErreur</span><span style="color:#008080"> </span><span style="color:#000000">&gt;=</span><span style="color:#008080"> </span><span style="color:#000080">500</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#000000">substr(</span><span style="color:#0000ff">$réponse</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">4</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// error-free return</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 无错误返回</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// --------------------------------------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">affiche(</span><span style="color:#0000ff">$échange</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$sens</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// displays $échange on screen</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// if $sens=1 displays --&gt;$echange</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// if $sens=2 displays &lt;-- $échange without the last 2 characters RCLF</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 在屏幕上显示 $échange</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 如果 $sens=1，则显示 --&gt;$echange</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 如果 $sens=2，则显示 &lt;-- $échange（去除最后两个字符）RCLF</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">switch</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$sens</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">case</span><span style="color:#008080"> </span><span style="color:#000080">1</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;--&gt; [</span><span style="color:#0000ff">$échange</span><span style="color:#008000">]\n&quot;</span><span style="color:#000000">;</span></span></span>
@@ -1193,18 +1197,18 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="color:#0000ff">$L</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">strlen(</span><span style="color:#0000ff">$échange</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;&lt;-- [&quot;</span><span style="color:#008080"> </span><span style="color:#000000">.</span><span style="color:#008080"> </span><span style="color:#000000">substr(</span><span style="color:#0000ff">$échange</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#000080">0</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$L</span><span style="color:#008080"> </span><span style="color:#000000">-</span><span style="color:#008080"> </span><span style="color:#000080">2</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">.</span><span style="color:#008080"> </span><span style="color:#008000">&quot;]\n&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">      </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span><span style="font-style:italic;color:#808080">////switch</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }//切换</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// --------------------------------------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">cutNewLinechar(</span><span style="color:#0000ff">$ligne</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// delete the end-of-line mark from $ligne if it exists</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 如果存在，则删除 $ligne 中的行尾标记</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">...</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p><em>infos.txt</em> 文件：</p>
+<p>文件 <em>infos.txt</em>：</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
 <span class="normal"><a href="#__codelineno-2-2">2</a></span>
 <span class="normal"><a href="#__codelineno-2-3">3</a></span>
@@ -1220,17 +1224,17 @@
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a>ligne3
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>第1行：[smtp.orange.fr] 用于发送电子邮件的服务器，[serge.tahe@univ-angers.fr] 发件人地址，[serge.tahe@istia.univ-angers.fr] 收件人地址
+  <li>第1行：[smtp.orange.fr] 用于发送邮件的服务器，[serge.tahe@univ-angers.fr] 发件人地址，[serge.tahe@istia.univ-angers.fr] 收件人地址
   </li>
   <li>第2行：邮件头。此处仅有一项，即邮件主题。
   </li>
   <li>第3行：空行结束邮件头
   </li>
-  <li>第 4–7 行：邮件正文
+  <li>第4-7行：邮件正文
   </li>
 </ul>
 
-<p>屏幕<strong>显示结果</strong>：</p>
+<p>屏幕显示<strong>结果</strong>：</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
@@ -1290,84 +1294,84 @@
 <a id="__codelineno-3-29" name="__codelineno-3-29"></a>Résultat de l&#39;envoi : Message envoyé
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>第 1 行：脚本执行跟踪消息
+  <li>第 1 行：脚本执行跟踪信息
   </li>
-  <li>第 2 行：来自 SMTP 服务器的首次响应。这是客户端连接到 SMTP 服务器 25 端口后的响应。服务器响应以 [xxx 消息] 或 [xxx-消息] 的形式呈现。第一种语法表示响应已完成。xxx 是状态码。大于或等于 500 的值表示发生错误。第二种语法表示响应尚未完成，后续将有另一行内容。
+  <li>第2行：SMTP服务器的首次响应。该响应发生在客户端连接到SMTP服务器25号端口之后。服务器的响应行格式为[xxx message]或[xxx-message]。 第一种语法表示响应已结束。xxx为结果代码。大于或等于500的值表示发生错误。第二种语法表示响应尚未结束，后续将有另一行内容。
   </li>
   <li>第 2 行：SMTP 服务器表示已准备好接收命令
   </li>
-  <li>第 3 行：客户端发送命令 [EHLO machineName]，其中 machineName 是客户端运行所在机器的主机名
+  <li>第 3 行：客户端发送命令 [EHLO nomDeMachine]，其中 nomDeMachine 是运行该客户端的机器的互联网名称
   </li>
-  <li>第 4–10 行：SMTP 服务器的响应
+  <li>第 4-10 行：SMTP 服务器的响应
   </li>
-  <li>第 11 行：客户端发送命令 [MAIL FROM: &lt;sender&gt;]，该命令指定了发件人的电子邮件地址。
+  <li>第11行：客户端发送命令[MAIL FROM: &lt;expéditeur&gt;]，该命令指定了发件人的电子邮件地址。
   </li>
-  <li>第 12 行：SMTP 服务器表示接受该地址。如果语法不正确，它本可能会拒绝该地址。不过，它不会验证该电子邮件地址是否实际存在。
+  <li>第 12 行：SMTP 服务器表示接受该地址。如果语法不正确，它本可能会拒绝该地址。不过，它不会验证该电子邮件地址是否真实存在。
   </li>
-  <li>第 13 行：客户端发送命令 [RCPT TO: &lt;recipient&gt;]，指定邮件收件人的电子邮件地址。
+  <li>第13行：客户端发送命令[RCPT TO: &lt;destinataire&gt;]，该命令指定了邮件收件人的地址。
   </li>
-  <li>第 14 行：SMTP 服务器响应表示接受该地址。此时同样会进行语法检查。
+  <li>第14行：SMTP服务器响应，表示接受该地址。此处同样进行了语法验证。
   </li>
-  <li>第 15 行：客户端发送 [DATA] 命令，告知用户后续行是邮件正文。
+  <li>第15行：客户端发送命令[DATA]，告知用户后续行即为邮件正文。
   </li>
-  <li>第 16 行：服务器响应，表示可以发送邮件。邮件是一系列文本行，必须以单字符行（句点）结尾。
+  <li>第16行：服务器响应称消息可以发送。该消息由多行文本组成，末尾必须为仅包含一个字符（句点）的行。
   </li>
-  <li>第 17–25 行：客户端发送的消息
+  <li>第17-25行：客户端发送的消息
   </li>
-  <li>第 17–19 行：消息头 [From:, To:, Subject:] 分别表示消息的发件人、收件人和主题。
+  <li>第17-19行：消息头[From:, To:, Subject:]分别用于标识消息的发件人、收件人和主题。
   </li>
-  <li>第 20 行：空行，表示标题结束
+  <li>第 20 行：空行，表示头部结束
   </li>
-  <li>第 21–23 行：消息正文
+  <li>第21-23行：消息正文
   </li>
-  <li>第 24 行：由单个句点组成的行，表示邮件的结束。
+  <li>第 24 行：仅由一个句点组成的行，表示消息结束。
   </li>
   <li>第 26 行：SMTP 服务器响应，表示接受该消息
   </li>
-  <li>第 27 行：客户端发送 [QUIT] 命令，表示操作已完成
+  <li>第 27 行：客户端发送命令 [QUIT] 以表示已完成
   </li>
-  <li>第 28 行：SMTP 服务器响应称将关闭与客户端的连接
+  <li>第 28 行：SMTP 服务器回复称将关闭与客户端的连接
   </li>
 </ul>
 
 <p>代码<strong>注释</strong></p>
-<p>由于脚本代码已添加了大量注释，因此我们将不再对其进行详细说明。</p>
+<p>由于脚本代码已附有大量注释，此处不再赘述。</p>
 <ul>
-  <li>第 48–80 行：处理 [infos.txt] 文件的函数，该文件包含待发送的消息以及发送所需的必要信息。该函数返回一个数组 ($error, $smtpServer, $sender, $recipient, $message)，其中：
+  <li>第 48-80 行：该函数处理文件 [infos.txt]，该文件包含待发送的消息以及发送所需的必要信息。 该函数返回一个数组（$erreur、$smtpServer、$expéditeur、$destinataire、$messge），其中：
     <ul>
-      <li><i>$error</i>：可能出现的错误信息；否则为空。
+      <li>$erreur：可能的错误消息，否则为空。
       </li>
-      <li><i>$smtpServer</i>：要连接的 SMTP 服务器名称
+      <li>$smtpServer：需连接的 SMTP 服务器名称
       </li>
-      <li><i>$sender</i>：发件人的电子邮件地址
+      <li>$expéditeur：发件人的电子邮件地址
       </li>
-      <li><i>$recipient</i>：收件人的电子邮件地址
+      <li>$destinataire：收件人的电子邮件地址
       </li>
-      <li><i>$message</i>：待发送的消息。除消息正文外，可能还包含头部信息。
+      <li>$message：待发送的消息。除消息正文外，还可能包含邮件头。
       </li>
     </ul>
   </li>
-  <li>第 84-157 行：<i>sendMail</i> 函数负责发送邮件。其参数如下：
+  <li>第 84-157 行：函数 <i>sendMail</i> 负责发送邮件。其参数如下：
     <ul>
-      <li><i>$smtpServer</i>：要连接的 SMTP 服务器名称
+      <li>$smtpServer：需要连接的SMTP服务器名称
       </li>
-      <li><i>$sender</i>：发件人的电子邮件地址
+      <li>$expéditeur：发件人的电子邮件地址
       </li>
-      <li><i>$recipient</i>：收件人的电子邮件地址
+      <li>$destinataire：收件人的电子邮件地址
       </li>
-      <li><i>$message</i>：待发送的消息。
+      <li>$message：待发送的消息。
       </li>
-      <li><i>$verbose</i>：设置为 1 表示应将与 SMTP 服务器的通信记录到控制台。
+      <li>$verbose：值为 1 时，表示与 SMTP 服务器的通信记录需显示在控制台上。
       </li>
     </ul>
   </li>
 </ul>
 
-<p><em>sendMail</em> 函数返回一条错误消息；如果没有错误，则返回一个空字符串。</p>
+<p>函数 <em>sendMail</em> 返回一条错误消息，若未发生错误则返回空值。</p>
 <ul>
-  <li>第 88 行：获取运行 Windows 操作系统的计算机的 Windows 名称。
+  <li>第 88 行：用于获取运行 Windows 的计算机的 Windows 名称。
   </li>
-  <li>第 99 行：我们已经看到，客户端/服务器对话遵循以下模式：
+  <li>第 99 行：我们看到客户端/服务器对话遵循以下模式：
     <ul>
       <li>客户端发送一行命令
       </li>
@@ -1375,15 +1379,15 @@
       </li>
     </ul>
   </li>
-  <li>第 161–208 行：`<i>sendCommand`</i> 函数接受以下参数：
+  <li>第161-208行：<i>函数</i>sendCommand支持以下参数：
     <ul>
-      <li>$connection：连接客户端与服务器的 TCP/IP 通道
+      <li>$connexion：连接客户端与服务器的 TCP / IP 通道
       </li>
-      <li>$command：要通过此通道发送的命令。将读取服务器对此命令的响应。
+      <li>$commande：要发送到该通道的命令。将读取服务器对此命令的响应。
       </li>
-      <li>$verbose：设置为 1 表示应在控制台上显示与 SMTP 服务器的交互内容。
+      <li>$verbose：设为1表示需在控制台显示与SMTP服务器的通信内容。
       </li>
-      <li>$withRCLF：设置为 1 表示必须在命令末尾添加换行标记 &quot;\r\n&quot;
+      <li>$withRCLF：值为 1 时，表示需在命令末尾添加换行符“\r\n”
       </li>
     </ul>
   </li>
@@ -1391,40 +1395,41 @@
   </li>
   <li>第 181 行：读取 SMTP 服务器响应的第一行，格式为 xxx 文本或 xxx-文本。后一种情况表示服务器还有另一行要发送。xxx 是服务器发送的错误代码。
   </li>
-  <li>第 188 行 – 从响应中提取错误代码
+  <li>第 188 行 – 获取响应中的错误代码
   </li>
-  <li>第 191–199 行：读取响应中的其余行
+  <li>第 191-199 行：读取响应中的其余行
   </li>
-  <li>第 203–204 行：如果错误代码 &gt;=500，则表示 SMTP 服务器报告了错误。
+  <li>第203-204行：若错误代码 &gt;=500，则表示SMTP服务器报告了错误。
   </li>
 </ul>
-<h2 id="94-inet_04">9.4. <span style="color: #4f81bd">第二个用于发送电子邮件的程序（inet_04）</span></h2>
-<p>该脚本与前一个脚本功能相同：发送电子邮件。为此我们使用了 PEAR 库中的模块。该库包含数十个涵盖各个领域的模块。我们将使用以下模块：</p>
+
+<h2 id="94-inet_04">9.4. <span style="color: #4f81bd">第二个邮件发送程序（inet_04）</span></h2>
+<p>该脚本与前一个具有相同功能：发送邮件。为此，我们使用了PEAR库中的模块。该库包含数十个涵盖不同领域的模块。我们将使用以下模块：</p>
 <ul>
-  <li><i>Net/SMTP</i>：用于与 SMTP 服务器通信的模块
+  <li><i>Net/SMTP</i>：用于与服务器进行交互的模块SMTP
   </li>
-  <li><i>Mail</i>：用于通过多种协议管理邮件发送的模块
+  <li><i>Mail</i>：一个支持通过不同协议管理邮件发送的模块。
   </li>
-  <li><i>Mail/Mime</i>：用于创建可包含附件的邮件的模块。
+  <li><i>Mail/Mime</i>：一个用于创建可包含附件的邮件的模块。
   </li>
 </ul>
 
-<p>要使用这些模块，您必须先将其安装在运行 PHP 脚本的机器上。安装 <em>WampServer</em> 软件包时已安装了 PHP 解释器。在其目录结构中，您可以安装 PEAR 模块。</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000020800000285D75E6C46.png" width="260" height="323" style="display:inline-block; margin:4px;width:6.879cm;height:8.534cm;" class="odt-zoomable" data-zoom-src="images/100000000000020800000285D75E6C46.png" /></td></tr></table>
+<p>要使用这些模块，首先需将其安装在运行脚本 PHP 的机器上。 安装软件包 <em>WampServer</em> 时，已安装了解释器 PHP。在其目录树中，可以安装模块 PEAR。</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000020800000285D75E6C46.png" width="260" height="323" style="display:inline-block; margin:4px;width:6.879cm;height:8.534cm;" class="odt-zoomable" data-zoom-src="images/100000000000020800000285D75E6C46.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，即 PHP 解释器的安装目录
+  <li>在 [1] 中，PHP 解释器的安装文件夹
   </li>
-  <li>[2] 表示将存放待安装 PEAR 模块的 PEAR 文件夹
+  <li>[2]，文件夹 PEAR 将包含待安装的模块 PEAR
   </li>
-  <li>[3] 是用于初始化 PEAR 库的 [go-pear.bat] 批处理文件
+  <li>[3]，用于初始化库 PEAR 的命令文件 [go-pear.bat]
   </li>
 </ul>
 
-<p>要初始化 PEAR 库，请打开一个 DOS 窗口并运行 [go-pear.bat] 文件。该脚本将连接到 PEAR 库网站，因此需要互联网连接。</p>
+<p>要初始化库 PEAR，需打开窗口 DOS 并执行文件 [go-pear.bat]。该脚本将连接到库 PEAR 的网站。 因此需要互联网连接。</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>C:\serveursSGBD\wamp21\bin\PHP\php5.3.5&gt;go-pear.bat
 </code></pre></div>
-<p>连接到 PEAR 库网站后，脚本将下载若干文件。其中包括一个新脚本 [pear.bat]。我们将使用此脚本安装所需的各种 PEAR 模块。调用此脚本时需提供参数。其中，[help] 参数会显示脚本支持的命令列表：</p>
+<p>连接到图书馆网站 PEAR 后，脚本将下载若干内容。其中包括一个新脚本 [pear.bat]。我们将使用该脚本安装所需的各个模块 PEAR。 调用该脚本时需提供参数。其中，参数 [help] 可显示脚本支持的命令列表：</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">C</span><span class="p">:</span>\<span class="n">serveursSGBD</span>\<span class="n">wamp21</span>\<span class="nb">bin</span>\<span class="n">PHP</span>\<span class="n">php5</span><span class="mf">.3.5</span><span class="o">&gt;</span><span class="n">pear</span> <span class="n">help</span>
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="n">Commands</span><span class="p">:</span>
 <a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="n">build</span>                  <span class="n">Build</span> <span class="n">an</span> <span class="n">Extension</span> <span class="n">From</span> <span class="n">C</span> <span class="n">Source</span>
@@ -1483,7 +1488,7 @@
 <a id="__codelineno-5-56" name="__codelineno-5-56" href="#__codelineno-5-56"></a><span class="n">Type</span> <span class="s2">&quot;pear help shortcuts&quot;</span> <span class="n">to</span> <span class="nb">list</span> <span class="nb">all</span> <span class="n">command</span> <span class="n">shortcuts</span><span class="o">.</span>
 <a id="__codelineno-5-57" name="__codelineno-5-57" href="#__codelineno-5-57"></a><span class="n">Type</span> <span class="s2">&quot;pear help &lt;command&gt;&quot;</span> <span class="n">to</span> <span class="n">get</span> <span class="n">the</span> <span class="n">help</span> <span class="k">for</span> <span class="n">the</span> <span class="n">specified</span> <span class="n">command</span><span class="o">.</span>
 </code></pre></div>
-<p>[install] 命令用于安装 PEAR 模块。您可以获取 [install] 命令的帮助：</p>
+<p>命令 [install] 用于安装 PEAR 模块。可通过命令 [install] 获取帮助：</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">C</span><span class="p">:</span>\<span class="n">serveursSGBD</span>\<span class="n">wamp21</span>\<span class="nb">bin</span>\<span class="n">PHP</span>\<span class="n">php5</span><span class="mf">.3.5</span><span class="o">&gt;</span><span class="n">pear</span> <span class="n">help</span> <span class="n">install</span>
 <a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">pear</span> <span class="n">install</span> <span class="p">[</span><span class="n">options</span><span class="p">]</span> <span class="p">[</span><span class="n">channel</span><span class="o">/</span><span class="p">]</span><span class="o">&lt;</span><span class="n">package</span><span class="o">&gt;</span> <span class="o">...</span>
 <a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="n">Installs</span> <span class="n">one</span> <span class="ow">or</span> <span class="n">more</span> <span class="n">PEAR</span> <span class="n">packages</span><span class="o">.</span>  <span class="n">You</span> <span class="n">can</span> <span class="n">specify</span> <span class="n">a</span> <span class="n">package</span> <span class="n">to</span> <span class="n">install</span> <span class="ow">in</span> <span class="n">four</span> <span class="n">ways</span><span class="p">:</span>
@@ -1532,7 +1537,7 @@
 <a id="__codelineno-6-46" name="__codelineno-6-46" href="#__codelineno-6-46"></a>  <span class="o">-</span><span class="n">p</span><span class="p">,</span> <span class="o">--</span><span class="n">pretend</span>
 <a id="__codelineno-6-47" name="__codelineno-6-47" href="#__codelineno-6-47"></a>        <span class="n">Only</span> <span class="nb">list</span> <span class="n">the</span> <span class="n">packages</span> <span class="n">that</span> <span class="n">would</span> <span class="n">be</span> <span class="n">downloaded</span>
 </code></pre></div>
-<p>需要安装的 PEAR 模块包括：[Mail]、[Mail_Mime]、[Net_SMTP]。在命令提示符窗口中，依次输入以下命令：</p>
+<p>需要安装的PEAR模块如下：[Mail]、[Mail_Mime]、[Net_SMTP]。在DOS窗口中，依次输入以下命令：</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>&lt;PHP_installDir&gt;pear install Mail
 <a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>...
 <a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>&lt;PHP_installDir&gt;pear install Mail_Mime
@@ -1540,8 +1545,8 @@
 <a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>&lt;PHP_installDir&gt;pear install Net_SMTP
 <a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>…
 </code></pre></div>
-<p>其中 &lt;PHP_installDir&gt; 是 PHP 解释器的安装目录（本例中为 C:\serveursSGBD\wamp21\bin\PHP\php5.3.5）</p>
-<p>您可以查看已安装的模块：</p>
+<p>其中 &lt;PHP_installDir&gt; 是 PHP 解释器的安装目录 （本例中为 C:\serveursSGBD\wamp21\bin\PHP\php5.3.5）</p>
+<p>可以看到已安装的模块：</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>C:\serveursSGBD\wamp21\bin\PHP\php5.3.5&gt;pear list
 <a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>INSTALLED PACKAGES, CHANNEL PEAR.php.NET:
 <a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>=========================================
@@ -1558,70 +1563,70 @@
 <a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>XML_Util         1.2.1   stable
 </code></pre></div>
 <p>这些模块安装在 &lt;PHP_installDir&gt;/PEAR 文件夹中：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000020B000003164B6AAF0C.png" width="262" height="395" style="display:inline-block; margin:4px;width:6.92cm;height:10.453cm;" class="odt-zoomable" data-zoom-src="images/100000000000020B000003164B6AAF0C.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000020B000003164B6AAF0C.png" width="262" height="395" style="display:inline-block; margin:4px;width:6.92cm;height:10.451cm;" class="odt-zoomable" data-zoom-src="images/100000000000020B000003164B6AAF0C.png" /></td></tr></table>
 
-<p>安装 PEAR 模块后，用于发送电子邮件的 PHP 脚本如下所示：</p>
+<p>安装了PEAR模块后，发送邮件的脚本PHP变为如下内容：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-php">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;?php</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// error management</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 错误处理</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">ini_set(</span><span style="color:#008000">&quot;display_errors&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;off&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// modules</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 模块</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">ini_set(</span><span style="color:#008000">&quot;include_path&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;.;C:\serveursSGBD\wamp21\bin\PHP\php5.3.5\PEAR&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">require_once</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Mail.php&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">require_once</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Mail/Mime.php&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">require_once</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Net/SMTP.php&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// client SMTP (SendMail Transfer Protocol) for sending a message</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// information is taken from a $INFOS file containing the following lines</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// line 1: smtp, sender, recipient, attachment</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// next lines: message text</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// sender:email sender</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// recipient: email recipient</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// smtp: name of smtp server to use</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// attachment: name of the document to be attached</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 客户端 SMTP（SendMail 传输协议），用于发送消息</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 这些信息取自一个名为$INFOS的文件，其中包含以下行</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 第 1 行：smtp、发件人、收件人、附件</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 后续行：邮件正文</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 发件人：发件人邮箱</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 收件人：收件人邮箱</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// smtp：要使用的 smtp 服务器名称</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 附件：要附加的文档名称</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// data</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">$INFOS</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#008000">&quot;mail2.txt&quot;</span><span style="color:#000000">;</span><span style="color:#008080"> </span><span style="font-style:italic;color:#808080">// mail settings</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// retrieve mail parameters</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 数据</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">$INFOS = &quot;mail2.txt&quot;; // 邮件发送参数</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 获取邮件参数</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">list</span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$sujet</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$attachement</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">getInfos(</span><span style="color:#0000ff">$INFOS</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// mistake?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 错误？</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$erreur</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;</span><span style="color:#0000ff">$erreur</span><span style="color:#008000">\n&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">exit</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Envoi du message [</span><span style="color:#0000ff">$smtpServer</span><span style="color:#008000">,</span><span style="color:#0000ff">$expéditeur</span><span style="color:#008000">,</span><span style="color:#0000ff">$destinataire</span><span style="color:#008000">,</span><span style="color:#0000ff">$sujet</span><span style="color:#008000">, </span><span style="color:#0000ff">$attachement</span><span style="color:#008000">]\n&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// sending mail in verbose mode</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 以详细模式发送邮件</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">$résultat</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">sendmail(</span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$sujet</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$attachement</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">print</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Résultat de l&#x27;envoi : </span><span style="color:#0000ff">$résultat</span><span style="color:#008000">\n&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// end</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 结束</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">exit</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">//-----------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">getInfos(</span><span style="color:#0000ff">$fichier</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// returns information ($smtp,$expéditeur,$destinataire,$message, $sujet, $attachement) taken from text file $fichier</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// line 1: smtp, sender, recipient, subject, attachment</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// next lines: message text</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 返回信息 ($smtp,$expéditeur,$destinataire,$message, $sujet, $attachement) 取自文本文件 $fichier</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 第1行：smtp、发件人、收件人、主题、附件</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 后续行：邮件正文</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// return</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 回车</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">array</span><span style="color:#000000">(</span><span style="color:#008000">&quot;&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$sujet</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$attachement</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">//getInfos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">//-----------------------------------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">sendmail(</span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$message</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$sujet</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$attachement</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// sends $message to smtp server $smtpserver from $expéditeur</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// for $destinataire. Document $attachement is attached to the message</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// message has subject $sujet</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 将 $message 发送至 SMTP 服务器 $smtpserver，发件人为 $expéditeur</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 发给 $destinataire。邮件中附带了文档 $attachement</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 该邮件的主题为 $sujet</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// message</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 消息</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$msg</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">new</span><span style="color:#008080"> </span><span style="color:#000000">Mail_Mime();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$msg</span><span style="color:#000000">-&gt;setTXTBody(</span><span style="color:#0000ff">$message</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$msg</span><span style="color:#000000">-&gt;addAttachment(</span><span style="color:#0000ff">$attachement</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$headers</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#0000ff">$msg</span><span style="color:#000000">-&gt;headers(</span><span style="font-weight:bold;color:#000000">array</span><span style="color:#000000">(</span><span style="color:#008000">&quot;From&quot;</span><span style="color:#008080"> </span><span style="color:#000000">=&gt;</span><span style="color:#008080"> </span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;To&quot;</span><span style="color:#008080"> </span><span style="color:#000000">=&gt;</span><span style="color:#008080"> </span><span style="color:#0000ff">$destinataire</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;Subject&quot;</span><span style="color:#008080"> </span><span style="color:#000000">=&gt;</span><span style="color:#008080"> </span><span style="color:#0000ff">$sujet</span><span style="color:#000000">));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// shipping</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#008080">// 发送</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$mailer</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#000000">&amp;Mail::factory(</span><span style="color:#008000">&quot;smtp&quot;</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">array</span><span style="color:#000000">(</span><span style="color:#008000">&quot;host&quot;</span><span style="color:#008080"> </span><span style="color:#000000">=&gt;</span><span style="color:#008080"> </span><span style="color:#0000ff">$smtpServer</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#008000">&quot;port&quot;</span><span style="color:#008080"> </span><span style="color:#000000">=&gt;</span><span style="color:#008080"> </span><span style="color:#000080">25</span><span style="color:#000000">));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#0000ff">$envoi</span><span style="color:#008080"> </span><span style="color:#000000">=</span><span style="color:#008080"> </span><span style="color:#0000ff">$mailer</span><span style="color:#000000">-&gt;send(</span><span style="color:#0000ff">$expéditeur</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$headers</span><span style="color:#000000">,</span><span style="color:#008080"> </span><span style="color:#0000ff">$msg</span><span style="color:#000000">-&gt;get());</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="font-weight:bold;color:#000000">if</span><span style="color:#008080"> </span><span style="color:#000000">(</span><span style="color:#0000ff">$envoi</span><span style="color:#008080"> </span><span style="color:#000000">===</span><span style="color:#008080"> </span><span style="font-weight:bold;color:#000000">TRUE</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
@@ -1630,16 +1635,16 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">    </span><span style="font-weight:bold;color:#000000">return</span><span style="color:#008080"> </span><span style="color:#0000ff">$envoi</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">}</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// --------------------------------------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">function</span><span style="color:#008080"> </span><span style="color:#000000">cutNewLinechar(</span><span style="color:#0000ff">$ligne</span><span style="color:#000000">)</span><span style="color:#008080"> </span><span style="color:#000000">{</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// delete the end-of-line mark from $ligne if it exists</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// 如果存在，则删除 $ligne 的行尾标记</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">  </span><span style="color:#000000">…</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
 </code></pre></div>
 
-<p>[mail2.txt] 文件：</p>
+<p>文件 [mail2.txt]：</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-9-1">1</a></span>
 <span class="normal"><a href="#__codelineno-9-2">2</a></span>
 <span class="normal"><a href="#__codelineno-9-3">3</a></span>
@@ -1649,63 +1654,63 @@
 <a id="__codelineno-9-4" name="__codelineno-9-4"></a>ligne3
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>第1行：依次为SMTP服务器、发件人地址、收件人地址、邮件主题、待附加的文档。
+  <li>第 1 行：依次为 SMTP 服务器、发件人地址、收件人地址、邮件主题、待附加的文档。
   </li>
-  <li>第2至4行：邮件正文
+  <li>第2-4行：邮件正文
   </li>
 </ul>
 
-<p>屏幕显示<strong>结果</strong></p>
+<p>屏幕<strong>显示结果</strong></p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>Envoi du message [smtp.orange.fr,serge.tahe@univ-angers.fr,serge.tahe@univ-angers.fr,test, document.pdf]
 <a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>Résultat de l&#39;envoi : Message envoyé
 </code></pre></div>
-<p><strong>评论</strong></p>
-<p>该脚本与前一个脚本的唯一区别在于使用了sendmail函数。下面我们将对此函数进行说明：</p>
+<p><strong>注释</strong></p>
+<p>该脚本与前一个脚本的唯一区别在于其 <em>sendmail</em> 函数。我们对此进行说明：</p>
 <ul>
-  <li>第 6 行：PEAR 模块的 PHP 脚本安装在 PHP 解释器默认不搜索的目录中。为了确保解释器能够找到 PEAR 模块，我们需要手动指定它应搜索的目录。可以在运行时修改 PHP 解释器的某些配置参数。这种修改仅对进行修改的脚本可见，且仅在该脚本执行期间有效。 PHP 解释器的默认配置位于文件 <i>&lt;PHP_installdir&gt;/PHP.ini </i>中。该文件包含以下格式的行： 
+  <li>第 6 行：模块 PEAR 中的脚本 PHP 被安装在一个默认情况下不会被解释器 PHP 搜索的目录中。 为了使解释器能够找到 PEAR 模块，我们需要手动指定 PHP 解释器应搜索的文件夹。在运行时，可以修改 PHP 解释器的某些配置参数。 此修改仅对执行该修改的脚本可见，且仅在脚本执行期间有效。PHP解释器的默认配置位于文件<i>&lt;PHP_installdir&gt;/PHP.ini中</i>。该文件包含以下形式的行 
   </li>
 </ul>
 
 <div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>clé=valeur
 </code></pre></div>
-<p>键的值可在运行时通过函数 <em>ini_set(key, new_value)</em> 进行修改。用于指定脚本所引用的 PHP 函数和类搜索路径的键是 <em>&#x27;include_path&#x27;</em>。在此，我们将脚本目录 (.) 以及 PHP 解释器安装目录内的 PEAR 目录都添加到了搜索路径中。</p>
+<p>该键的值可在运行时通过函数 <em>ini_set(key, nouvelle_valeur)</em> 进行修改。 用于指定解释器搜索脚本所引用的 PHP 函数和类的路径的键是 <em>&#x27;include_path&#x27;</em>。 在此，我们将脚本所在的文件夹（.）以及 PHP 解释器安装目录下的 PEAR 文件夹同时添加到搜索路径中。</p>
 <ul>
-  <li>第 7–9 行：加载用于发送电子邮件的 PHP 脚本。
+  <li>第7-9行：加载用于发送邮件的脚本PHP。
   </li>
-  <li>第 50 行：<i>sendmail</i> 函数，用于处理电子邮件的发送。其参数如下：
+  <li>第 50 行：负责发送邮件的 <i>sendmail</i> 函数。其参数如下：
   </li>
 </ul>
 
 <ol>
     <ul>
-      <li><i>$smtpServer</i>：要连接的 SMTP 服务器名称
+      <li>$smtpServer：需要连接的SMTP服务器名称
       </li>
-      <li><i>$sender</i>：发件人的电子邮件地址
+      <li>$expéditeur：发件人的电子邮件地址
       </li>
-      <li><i>$recipient</i>：收件人的电子邮件地址
+      <li>$destinataire：收件人的电子邮件地址
       </li>
-      <li><i>$message</i>：待发送的邮件正文
+      <li>$message：待发送的邮件正文。
       </li>
-      <li><i>$subject</i>：邮件的主题
+      <li>$sujet：邮件主题
       </li>
-      <li><i>$attachment</i>：要附加到消息中的文档名称
+      <li>$attachement：要作为邮件附件的文档名称
       </li>
     </ul>
 </ol>
 
-<p><em>sendMail</em> 函数返回一条错误消息；若未发生错误，则该消息为空。</p>
+<p>函数 <em>sendMail</em> 返回一条错误消息，若未发生错误则返回空值。</p>
 <ul>
-  <li>第 56 行：创建一个 <i>Mail_Mime</i> 消息。该消息由头部（发件人、收件人、主题）和正文（消息本身）组成
+  <li>第 56 行：创建类型为 <i>Mail_Mime</i> 的消息。该消息由标题（From、To、Subject）和正文（消息本身）组成
   </li>
   <li>第 57 行：设置 <i>Mail_Mime</i> 消息的正文。
   </li>
-  <li>第 58 行：将文档附加到邮件中
+  <li>第 58 行：将文档附加到消息中
   </li>
-  <li>第 59 行：设置 <i>Mail_Mime</i> 消息的头部（发件人、收件人、主题）
+  <li>第 59 行：设置消息 <i>Mail_Mime</i> 的头部（From、To、Subject）
   </li>
-  <li>第 61 行：创建负责发送 <i>Mail_Mime</i> 消息的类<i>。</i>该方法的第一个参数是要使用的协议名称，本例中为 SMTP 协议。第二个参数是一个数组，指定要使用的 SMTP 服务名称和端口
+  <li>第 61 行：创建负责发送消息 <i>Mail_Mime</i> 的类<i>。</i>该方法的第一个参数是要使用的协议名称，此处为 SMTP 协议。第二个参数是一个数组，用于指定要使用的 SMTP 服务名称和端口
   </li>
-  <li>第 62 行：发送消息。send 方法接受三个参数：发件人地址、<i>Mail_Mime</i> 消息的头部以及 <i>Mail_Mime</i> 消息的正文。如果消息发送成功，send 函数返回布尔值 TRUE；否则返回错误消息。
+  <li>第 62 行：发送邮件。send 方法接收三个参数：发件人地址、邮件头 <i>Mail_Mime</i> 以及邮件正文 <i>Mail_Mime</i>。 如果发送成功，send 函数返回布尔值 TRUE；否则返回错误信息。
   </li>
 </ul>
 
